@@ -14,6 +14,31 @@ Before you ever start work on a project, please do the following (Click on each 
 
 <details>
 
+<summary>Set up a Tsheets Account</summary>
+
+It's important--required, in fact--that you log and submit your hours every single day. All of 'em. Or Paul will yell at you.
+
+It's also sort of a pain. This should help make it less painful.
+
+- Log your hours every day at the end of the work day. If you need to adjust later, you can, so don't hold off because you're not sure if you've finished with your day. 
+- Pull up [So Company's Tsheets](https://storij.tsheets.com/#w_status_box): Check in with your manager to determine which boxes you need to fill in.
+- Hit save (blue button on the bottom right).
+- Then, on the right just above your timecard, click "submit time."
+- Ensure there's a checkmark in that day's box, and then click submit.
+- **Important**: You must also submit the weekend's hours, even if you don't work any hours. If you know you won't be working the weekend, it's okay to click your zero hours for the weekend in advance. 
+- Then, just to be difficult, you need to do it again for AdHoc if you're working one of their contracts.
+- So, just under your name at right top corner of the page, click "sign out" in the pull-down menu.
+- Then, go to the [AdHoc sign-in page](https://adhoc.tsheets.com/page/login).
+- **Important**: Make sure you hit enter so the link actually takes you to the adhoc page, rather than back to the So Company page. That catches a lot of people. 
+- Talk to your manager about what needs to be filled out for the AdHoc ticket.
+- Save and submit your hours.
+- **Important**: For Adhoc, Tsheets automatically checks the boxes for the entire week when you go to submit your hours. Make sure only the box for that day is clicked, or you'll have a hassle on your hands.
+- There's also a Tsheets app. 
+
+</details>
+
+<details>
+
 <summary>Set up your Github and Slack accounts</summary>
 
 1. Ask your team lead to set you up on Github. 
@@ -28,7 +53,9 @@ Before you ever start work on a project, please do the following (Click on each 
 
 <summary>PIV Card</summary>
 
-The PIV card allows you access to VA email, buildings and programs. It's a long, hard, slog of paperwork and waiting, but keep your chin up! Ask for help. Expect delays. Keep asking after it.   
+The PIV card allows you access to VA email, buildings and programs. It's a long, hard, slog of paperwork and waiting, but keep your chin up! Ask for help. Expect delays. Keep asking after it. 
+
+Also, keep in mind that this is billable time because you are doing it to be able to work for the client.  
 
 [Find out more about the PIV process](https://github.com/thesocompany/thesocompany.github.io/blob/master/PIV%20Card%20onboarding.md).
 
