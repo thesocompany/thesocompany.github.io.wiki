@@ -14,7 +14,7 @@ Before you ever start work on a project, please do the following (Click on each 
 
 <details>
 
-<summary>Set up a Tsheets Account</summary>
+<summary>Working with Tsheets</summary>
 
 It's important--required, in fact--that you log and submit your hours every single day. All of 'em. Or Paul will yell at you.
 
